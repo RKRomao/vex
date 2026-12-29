@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>VAXIEL - A Bibliotecária Tática | Ordem do Códice Escarlate</title>
+  <meta name="description" content="Dossiê oficial de Vaxiel, A Bibliotecária Tática (Sniper Arcana). Última Executora da Ordem do Códice Escarlate. Ilustrações, lore, transmissão HUD, cronograma semanal e protocolos de operação." />
+  <meta name="theme-color" content="#0B0B0E" />
+  <meta name="author" content="Ordem do Códice Escarlate" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:site_name" content="VAXIEL — A Bibliotecária Tática" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="VAXIEL — A Bibliotecária Tática" />
+  <meta property="og:description" content="Canais de mana estabilizados. Integridade do arnês a 90%. Identificação de dimensão: Terra." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/og_vaxiel.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Vaxiel — A Bibliotecária Tática: arte escarlate sobre fundo escuro com o título VAXIEL" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VAXIEL — A Bibliotecária Tática" />
+  <meta name="twitter:description" content="Canais de mana estabilizados. Integridade do arnês a 90%. Identificação de dimensão: Terra." />
+  <meta name="twitter:image" content="assets/img/og_vaxiel.jpg" />
+  <meta name="twitter:image:alt" content="Vaxiel — A Bibliotecária Tática: arte escarlate sobre fundo escuro com o título VAXIEL" />
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "pt-PT",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quem é a Vaxiel?",
+        "acceptedAnswer": { "@type": "Answer", "text": "É a última Executora de Anomalias da Ordem do Códice Escarlate, uma sociedade secreta que caçava abominações mágicas e apagava registos de feitiçaria proibida. Hoje transmite da Terra como A Bibliotecária Tática, Sniper Arcana da Ordem." }
+      },
+      {
+        "@type": "Question",
+        "name": "O que é o Grimório Balístico?",
+        "acceptedAnswer": { "@type": "Answer", "text": "É um tomo arcano ligado ao rifle de precisão. Calcula trajetórias impossíveis e imbui cada bala com feitiços de aniquilação e selamento — tudo é meticulosamente escrito antes do disparo." }
+      },
+      {
+        "@type": "Question",
+        "name": "Porque é que ela fala como um relatório militar?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Para Vaxiel, a Terra é território hostil e cada transmissão é uma operação de recolha de inteligência. O chat é um terminal de interceções, os memes são cognitohazards e os vídeos de gatinhos são testes de física local." }
+      },
+      {
+        "@type": "Question",
+        "name": "O que é a gaiola de Faraday mágica?",
+        "acceptedAnswer": { "@type": "Answer", "text": "É o arnês de correias vermelhas e fivelas prateadas que contém a energia dos feitiços dela. Quando um arnês cede, a segunda forma manifesta-se: asas de fogo de limites pretos, raios de energia e poder sem contenção." }
+      },
+      {
+        "@type": "Question",
+        "name": "O que é o Quartel-General?",
+        "acceptedAnswer": { "@type": "Answer", "text": "É o servidor da comunidade onde os Spotters se reúnem e enviam vídeos de gatinhos, memes e receitas bizarras para serem analisados com total seriedade militar — sobretudo ao sábado, no Protocolo de Análise Comunitária." }
+      },
+      {
+        "@type": "Question",
+        "name": "Quando e onde decorrem as transmissões?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Três infiltrações por semana — terça, quinta e sábado — com sessões de 3 a 4 horas, às 21:00 (hora de Lisboa). Segunda, quarta e sexta são dias de backoffice e domingo é racionamento de mana absoluto." }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "inLanguage": "pt-PT",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Vaxiel",
+      "alternateName": ["A Bibliotecária Tática", "VX-01"],
+      "jobTitle": "Executora de Anomalias // VTuber",
+      "description": "Última Executora de Anomalias da Ordem do Códice Escarlate. Sniper Arcana, portadora do Grimório Balístico e da gaiola de Faraday mágica.",
+      "image": "assets/img/vax_principal.jpg",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Ordem do Códice Escarlate"
+      }
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261229f" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="is-loading" data-mode="contained">
+
+  <!-- ===================== SVG SPRITE ===================== -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/><rect x="9" y="9" width="6" height="6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-operator" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17"/><rect x="8" y="2" width="8" height="4" fill="currentColor" stroke="none"/><circle cx="12" cy="11.5" r="2.6"/><path d="M7.4 18.6c.7-2.2 2.5-3.3 4.6-3.3s3.9 1.1 4.6 3.3"/></symbol>
+    <symbol id="i-lore" viewBox="0 0 24 24"><path d="M3 5l9 3 9-3v14l-9-3-9 3z"/><path d="M12 8v11"/><path d="M6.2 10h2.6M15.2 10h2.6"/></symbol>
+    <symbol id="i-media" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13"/><path d="M10 7.8l5 2.7-5 2.7z" fill="currentColor" stroke="none"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/><rect x="7" y="13" width="3.5" height="3.5" fill="currentColor" stroke="none"/><path d="M14 14.8h3"/></symbol>
+    <symbol id="i-ops" viewBox="0 0 24 24"><path d="M7 7h10l4 5-2 6h-4l-2-2h-2l-2 2H5l-2-6z"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r="1" fill="currentColor" stroke="none"/><circle cx="17.5" cy="14" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-intel" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5z"/><path d="M15 3v4h4M8 11h8M8 15h8M8 7h4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.22-6.82-5.96 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-twitch" viewBox="0 0 24 24"><path d="M4.3 3h15.4v10.6l-4.2 4.2h-3.4L9.6 20.3H7.2v-2.5H4.3zm2.2 2.2v10.4h2.7v1.9l1.9-1.9h3.6l2.8-2.8V5.2zm4.9 2.4h2.1v4.6h-2.1zm4 0h2.1v4.6h-2.1z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M22 12s0-3.3-.42-4.88a2.5 2.5 0 0 0-1.77-1.77C18.24 5 12 5 12 5s-6.24 0-7.81.35A2.5 2.5 0 0 0 2.42 7.12C2 8.7 2 12 2 12s0 3.3.42 4.88a2.5 2.5 0 0 0 1.77 1.77C5.76 19 12 19 12 19s6.24 0 7.81-.35a2.5 2.5 0 0 0 1.77-1.77C22 15.3 22 12 22 12zM10 15V9l5 3z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-frame" viewBox="0 0 24 24"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><path d="M8 8h8v8H8z"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16"/><path d="M7 9l3 3-3 3M12 15h5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 17H2z"/><path d="M12 9v5M12 16.6v.6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+
+  <!-- ===================== LOADER ===================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__grid" aria-hidden="true"></div>
+    <div class="loader__inner">
+      <div class="loader__brand">
+        <span class="eagle-mask loader__eagle" aria-hidden="true"></span>
+        <span class="loader__word">VAXIEL</span>
+      </div>
+      <div class="loader__meta mono"><span>ORDEM DO CÓDICE ESCARLATE // CANAL SEGURO</span><span><b id="loaderPct">00</b>%</span></div>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+      <div class="loader__status mono" id="loaderStatus">A ESTABELECER LIGAÇÃO</div>
+    </div>
+  </div>
+
+  <!-- ===================== MOBILE HEADER ===================== -->
+  <header class="m-top" id="mTop">
+    <a class="m-top__brand" href="#home" aria-label="Vaxiel — Início">
+      <span class="eagle-mask m-top__eagle" aria-hidden="true"></span>
+      <span>VAXIEL</span>
+    </a>
+    <div class="m-top__right">
+      <a class="m-top__cta" href="#intel">SEGUIR CANAL</a>
+      <button class="m-top__burger" id="burger" type="button" aria-label="Abrir menu" aria-controls="mobileMenu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <!-- ===================== MOBILE MENU ===================== -->
+  <div class="m-menu" id="mobileMenu" aria-hidden="true">
+    <div class="m-menu__head mono"><span>NAVEGAÇÃO // VX-01</span><span>SINAL ESTÁVEL</span></div>
+    <nav class="m-menu__nav" aria-label="Navegação móvel">
+      <a href="#home" class="m-menu__link" data-section="home"><span>01</span><b>BASE</b><i></i></a>
+      <a href="#operadora" class="m-menu__link" data-section="operadora"><span>02</span><b>OPERADORA</b><i></i></a>
+      <a href="#lore" class="m-menu__link" data-section="lore"><span>03</span><b>LORE</b><i></i></a>
+      <a href="#hud" class="m-menu__link" data-section="hud"><span>04</span><b>TRANSMISSÃO</b><i></i></a>
+      <a href="#cronograma" class="m-menu__link" data-section="cronograma"><span>05</span><b>CRONOGRAMA</b><i></i></a>
+      <a href="#comportamentos" class="m-menu__link" data-section="comportamentos"><span>06</span><b>OPERAÇÕES</b><i></i></a>
+      <a href="#intel" class="m-menu__link" data-section="intel"><span>07</span><b>INTEL</b><i></i></a>
+    </nav>
+    <div class="m-menu__foot">
+      <p class="mono">ORDEM DO CÓDICE ESCARLATE // A BIBLIOTECÁRIA TÁTICA</p>
+      <div class="m-menu__socials">
+        <a href="#intel" aria-label="X / Twitter"><svg class="ic ic--fill"><use href="#i-x"/></svg></a>
+        <a href="#intel" aria-label="Twitch"><svg class="ic ic--fill"><use href="#i-twitch"/></svg></a>
+        <a href="#intel" aria-label="YouTube"><svg class="ic ic--fill"><use href="#i-youtube"/></svg></a>
+        <a href="#intel" aria-label="Comunidade"><svg class="ic"><use href="#i-chat"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== RAIL (DESKTOP) ===================== -->
+  <aside class="rail" aria-label="Navegação principal">
+    <a class="rail__brand" href="#home" aria-label="Vaxiel — Início">
+      <span class="eagle-mask rail__eagle" aria-hidden="true"></span>
+      <span class="rail__word">VAXIEL</span>
+    </a>
+    <nav class="rail__nav">
+      <span class="rail__marker" id="railMarker" aria-hidden="true"></span>
+      <a href="#home" class="rail__item is-active" data-section="home"><span class="rail__icon"><svg class="ic"><use href="#i-home"/></svg></span><span class="rail__label">BASE</span></a>
+      <a href="#operadora" class="rail__item" data-section="operadora"><span class="rail__icon"><svg class="ic"><use href="#i-operator"/></svg></span><span class="rail__label">OPERADORA</span></a>
+      <a href="#lore" class="rail__item" data-section="lore"><span class="rail__icon"><svg class="ic"><use href="#i-lore"/></svg></span><span class="rail__label">LORE</span></a>
+      <a href="#hud" class="rail__item" data-section="hud"><span class="rail__icon"><svg class="ic"><use href="#i-media"/></svg></span><span class="rail__label">TRANSMISSÃO</span></a>
+      <a href="#cronograma" class="rail__item" data-section="cronograma"><span class="rail__icon"><svg class="ic"><use href="#i-calendar"/></svg></span><span class="rail__label">CRONOGRAMA</span></a>
+      <a href="#comportamentos" class="rail__item" data-section="comportamentos"><span class="rail__icon"><svg class="ic"><use href="#i-ops"/></svg></span><span class="rail__label">OPERAÇÕES</span></a>
+      <a href="#intel" class="rail__item" data-section="intel"><span class="rail__icon"><svg class="ic"><use href="#i-intel"/></svg></span><span class="rail__label">INTEL</span></a>
+    </nav>
+    <div class="rail__foot">
+      <div class="rail__socials">
+        <a href="#intel" aria-label="X / Twitter"><svg class="ic ic--fill"><use href="#i-x"/></svg></a>
+        <a href="#intel" aria-label="Twitch"><svg class="ic ic--fill"><use href="#i-twitch"/></svg></a>
+        <a href="#intel" aria-label="YouTube"><svg class="ic ic--fill"><use href="#i-youtube"/></svg></a>
+      </div>
+      <a href="#intel" class="rail__tile" aria-label="Seguir canal">
+        <span>SEGUIR<br>CANAL</span>
+        <svg class="ic"><use href="#i-arrow"/></svg>
+      </a>
+      <span class="rail__copy" aria-hidden="true">© 2026</span>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- ============================================================
+         00 — HOME / HERO
+         ============================================================ -->
+    <section class="hero" id="home" data-section="home" data-theme="dark">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <div class="hero__lines"></div>
+        <div class="hero__eagle eagle-mask"></div>
+        <div class="hero__art" id="heroArt">
+          <img src="assets/img/vax_principal.jpg" alt="" width="932" height="2048" fetchpriority="high" />
+        </div>
+        <div class="hero__shade"></div>
+        <div class="hero__dots"></div>
+      </div>
+
+      <div class="hero__top">
+        <span class="hero__crumb mono"><i class="sq"></i> CÓDICE ESCARLATE // ARQUIVO OFICIAL</span>
+        <div class="hero__top-right mono">
+          <span class="signal" id="heroSignal"><i class="dot"></i> SINAL ESTÁVEL</span>
+          <span class="hero__dim">DIMENSÃO: TERRA</span>
+          <span class="hero__ver">V.01</span>
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__kicker">
+          <span class="chip chip--crimson">TEMPORADA 01</span>
+          <span class="mono">A BIBLIOTECÁRIA TÁTICA // SNIPER ARCANA</span>
+        </div>
+        <h1 class="hero__title" aria-label="Vaxiel">
+          <span class="hero__title-main">VAXIEL</span>
+          <span class="hero__title-ghost" aria-hidden="true">VAXIEL</span>
+        </h1>
+        <div class="hero__sub">
+          <span class="hero__sub-line"></span>
+          <p>A última Executora da <b>Ordem do Códice Escarlate</b>. O seu grimório calcula trajetórias impossíveis; o seu arnês contém um poder capaz de rasgar o mundo.</p>
+        </div>
+        <div class="hero__actions">
+          <a href="#operadora" class="btn btn--crimson"><span>ABRIR DOSSIÊ DA OPERADORA</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a href="#hud" class="btn btn--outline-light"><span>VER TRANSMISSÃO</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <a href="#operadora" class="hero__scroll mono"><span>DESCER</span><i></i></a>
+        <div class="hero__stats mono">
+          <div><span>INTEGRIDADE DO ARNÊS</span><b id="heroHarness">90%</b></div>
+          <div><span>CANAL</span><b>01 // CRIPTOGRAFADO</b></div>
+          <div><span>INFILTRAÇÃO</span><b id="infiltrationClock">00:00:00</b></div>
+        </div>
+        <span class="hero__motto mono">ORDO PERFECTUS <em>//</em> POTESTAS ABSOLUTA</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         01 — OPERADORA
+         ============================================================ -->
+    <section class="sec sec--paper operator" id="operadora" data-section="operadora" data-theme="light">
+      <header class="sec-head" data-reveal>
+        <div class="sec-head__left">
+          <span class="sec-head__icon"><svg class="ic"><use href="#i-operator"/></svg></span>
+          <div>
+            <p class="eyebrow mono">// 01 — ARQUIVO DE OPERADORA</p>
+            <h2 class="sec-title">OPERADORA</h2>
+          </div>
+        </div>
+        <div class="sec-head__right">
+          <p class="sec-head__desc">Dossiê confidencial da última Executora de Anomalias ao serviço da Ordem do Códice Escarlate. Ilustrações, turnaround e equipamento.</p>
+          <p class="sec-head__meta mono"><span>REF. VX-01</span><span>CLASSE // SNIPER ARCANA</span></p>
+        </div>
+      </header>
+
+      <div class="op">
+        <div class="op__stage-col" data-reveal>
+          <div class="op-tabs" role="tablist" aria-label="Vista da operadora">
+            <button class="op-tab is-active" type="button" role="tab" aria-selected="true" data-op-tab="gallery"><b>01</b><span>ILUSTRAÇÕES</span></button>
+            <button class="op-tab" type="button" role="tab" aria-selected="false" data-op-tab="turnaround"><b>02</b><span>TURNAROUND</span></button>
+            <button class="op-tab" type="button" role="tab" aria-selected="false" data-op-tab="outfit"><b>03</b><span>EQUIPAMENTO</span></button>
+          </div>
+
+          <!-- Painel 01: Galeria -->
+          <div class="op-panel is-active" data-op-panel="gallery">
+            <div class="op-stage" id="opStage">
+              <div class="op-stage__ambient" id="opAmbient" aria-hidden="true"></div>
+              <div class="op-stage__grid" aria-hidden="true"></div>
+              <div class="op-stage__eagle eagle-mask" aria-hidden="true"></div>
+              <img class="op-stage__img" id="opImage" src="assets/img/vax_principal.jpg" alt="Vaxiel — ilustração principal" width="932" height="2048" />
+              <span class="op-stage__tag mono" id="opTag">GALERIA // 01</span>
+              <span class="op-stage__kind mono" id="opKind">ILUSTRAÇÃO PRINCIPAL</span>
+              <div class="op-stage__bar">
+                <div class="op-stage__caption mono" id="opCaption">Corpo inteiro de frente · cabelo em rabo de cavalo alto · grimório fechado</div>
+                <div class="op-stage__nav">
+                  <button class="circle-btn" id="opPrev" type="button" aria-label="Ilustração anterior"><svg class="ic"><use href="#i-arrow-left"/></svg></button>
+                  <span class="op-stage__count mono"><b id="opCurrent">01</b> / <span id="opTotal">11</span></span>
+                  <button class="circle-btn" id="opNext" type="button" aria-label="Ilustração seguinte"><svg class="ic"><use href="#i-arrow"/></svg></button>
+                </div>
+              </div>
+            </div>
+            <div class="op-thumbs" id="opThumbs" role="group" aria-label="Selecionar ilustração"></div>
+          </div>
+
+          <!-- Painel 02: Turnaround -->
+          <div class="op-panel" data-op-panel="turnaround" hidden>
+            <div class="plate">
+              <div class="plate__canvas plate__canvas--wide">
+                <span class="plate__tag mono">REFERÊNCIA // TURNAROUND</span>
+                <span class="plate__count mono">01 / 03 POSES</span>
+                <img src="vax_imgs/ilustracao_vax_frente-costas-e-costas.jpg" alt="Folha de turnaround de Vaxiel: frente, costas 3/4 esquerda e costas 3/4 direita" loading="lazy" width="512" height="342" />
+              </div>
+              <div class="plate__copy">
+                <p class="eyebrow mono">// MODELAGEM — 3 POSES</p>
+                <h3 class="plate__title">FRENTE · COSTAS 3/4 ESQ. · COSTAS 3/4 DIR.</h3>
+                <p>Folha de viragem em fundo preto puro. Documenta a continuidade do casaco estruturado, do colarinho alto, do jabot e do sistema de arnês de correias vermelhas da gaiola de Faraday mágica.</p>
+                <ul class="chips-list mono">
+                  <li>01 FRENTE</li><li>02 COSTAS 3/4 ESQ.</li><li>03 COSTAS 3/4 DIR.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel 03: Equipamento -->
+          <div class="op-panel" data-op-panel="outfit" hidden>
+            <div class="plate">
+              <div class="plate__canvas plate__canvas--sheet">
+                <span class="plate__tag mono">EQUIPAMENTO // BREAKDOWN</span>
+                <img src="vax_imgs/outfit_breakdown_gothic_tech.jpg" alt="Outfit Breakdown — Gothic-Tech Ensemble: casaco, arnês, camisa, acessórios e botas" loading="lazy" width="383" height="512" />
+              </div>
+              <div class="plate__copy">
+                <p class="eyebrow mono">// GOTHIC-TECH ENSEMBLE</p>
+                <h3 class="plate__title">O TRAJE É A PRÓPRIA JAULA</h3>
+                <p>O pesado sobretudo preto é tecido com <b>kevlar arcano</b>. O sistema de arnês e correias vermelhas envolve o tronco e as coxas em «X», interligado por fivelas prateadas e argolas em «O» e «D»: sem estes limitadores, a energia dos seus feitiços rasgaria o corpo. As <b>solas vermelhas</b> desenham círculos de transmutação no chão.</p>
+                <ul class="outfit-list">
+                  <li><b>01</b> Casaco estruturado preto, forro vermelho escuro e costuras a contornar a silhueta</li>
+                  <li><b>02</b> Arnês geométrico de correias vermelhas + fivelas prateadas (gaiola de Faraday)</li>
+                  <li><b>03</b> Camisa branca de colarinho alto com jabot + minissaia preta plissada</li>
+                  <li><b>04</b> Luvas curtas pretas + Grimório Balístico ornamentado</li>
+                  <li><b>05</b> Meia-calça vermelha translúcida + botas over-the-knee de saltos agulha e solas vermelhas</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="op__dossier" data-reveal style="--d:.12s">
+          <div class="dossier__head mono">
+            <span>DOSSIÊ // VX-01</span>
+            <span class="dossier__stamp">EXCLUSÃO DE ANOMALIAS</span>
+          </div>
+          <h3 class="dossier__name">VAXIEL</h3>
+          <p class="dossier__role">A BIBLIOTECÁRIA TÁTICA <em>// SNIPER ARCANA</em></p>
+          <dl class="specs">
+            <div><dt>Facção</dt><dd>Ordem do Códice Escarlate</dd></div>
+            <div><dt>Estatuto</dt><dd>Última Executora sobrevivente</dd></div>
+            <div><dt>Fandom</dt><dd>Spotters</dd></div>
+            <div><dt>Arma / Artefacto</dt><dd>Grimório Balístico + Rifle de Precisão</dd></div>
+            <div><dt>Equipamento</dt><dd>Arnês de contenção («Gaiola de Faraday Mágica»)</dd></div>
+            <div><dt>Design</dt><dd>Gothic-Tech / Gothic-Witch</dd></div>
+          </dl>
+          <blockquote class="quote-block">
+            <span class="quote-block__mark" aria-hidden="true">«</span>
+            <p>Os donativos e subscrições não são para comprar videojogos, mas sim fundos de financiamento para o esforço de guerra e aquisição de munição mágica.</p>
+          </blockquote>
+          <p class="dossier__bio" id="opBio">Corpo inteiro de frente: cabelo castanho em rabo de cavalo alto, olhos azul-acinzentados e o grimório fechado. Numa dimensão paralela onde o misticismo gótico colidiu com o avanço militar tático, Vaxiel era uma das melhores Executoras de Anomalias da Ordem do Códice Escarlate.</p>
+          <div class="dossier__progress"><i id="opProgress"></i></div>
+          <div class="dossier__foot mono"><span>ARQUIVO // 01 / 11</span><span>ORDEM DO CÓDICE ESCARLATE</span></div>
+        </aside>
+      </div>
+
+      <span class="sec-vert mono" aria-hidden="true">VAXIEL — DOSSIÊ DE OPERADORA — VX-01</span>
+    </section>
+
+    <!-- ============================================================
+         02 — LORE
+         ============================================================ -->
+    <section class="sec sec--dark lore" id="lore" data-section="lore" data-theme="dark">
+      <div class="lore__bg" aria-hidden="true">
+        <div class="lore__bg-glow"></div>
+        <div class="lore__bg-eagle eagle-mask"></div>
+        <div class="lore__bg-lines"></div>
+      </div>
+
+      <header class="sec-head sec-head--dark" data-reveal>
+        <div class="sec-head__left">
+          <span class="sec-head__icon"><svg class="ic"><use href="#i-lore"/></svg></span>
+          <div>
+            <p class="eyebrow mono">// 02 — ARQUIVO CLASSIFICADO</p>
+            <h2 class="sec-title">LORE</h2>
+          </div>
+        </div>
+        <div class="sec-head__right">
+          <p class="sec-head__desc">Registos recuperados do Códice Escarlate. A origem da Ordem, o segredo do traje, a fuga para a Terra e a fachada de streamer.</p>
+          <p class="sec-head__meta mono"><span>NÍVEL DE ACESSO // EXECUTORA</span><span>4 FICHEIROS</span></p>
+        </div>
+      </header>
+
+      <div class="lore__stage">
+        <div class="lore__diagram" data-reveal aria-hidden="true">
+          <div class="orbit">
+            <svg class="orbit__ring orbit__ring--outer" viewBox="0 0 400 400">
+              <circle cx="200" cy="200" r="188" />
+              <circle class="orbit__dash" cx="200" cy="200" r="170" />
+              <circle class="orbit__thin" cx="200" cy="200" r="128" />
+              <path class="orbit__arc" d="M 200 12 A 188 188 0 0 1 362 112" />
+              <path class="orbit__arc orbit__arc--b" d="M 38 288 A 188 188 0 0 0 200 388" />
+              <g class="orbit__ticks">
+                <path d="M200 24v14M200 362v14M24 200h14M362 200h14M76 76l10 10M314 314l10 10M324 76l-10 10M86 324l-10-10"/>
+              </g>
+            </svg>
+            <div class="orbit__core">
+              <img src="vax_imgs/codice-stamp.jpg" alt="" width="510" height="507" loading="lazy" />
+            </div>
+            <span class="orbit__label orbit__label--a mono">SIGILLUM ORDINIS</span>
+            <span class="orbit__label orbit__label--b mono">ANNO MMXXVI</span>
+            <span class="orbit__label orbit__label--c mono">VX-01 // TERRA</span>
+          </div>
+          <div class="lore__diagram-caption mono">
+            <span><i class="sq"></i> TRANSMISSÃO ESTÁVEL</span>
+            <span>LAT 34.21 / LON -8.77</span>
+          </div>
+        </div>
+
+        <div class="lore__content" data-reveal style="--d:.1s">
+          <div class="lore__code mono">
+            <span id="loreCode">FICHEIRO // 01-ORIGEM</span>
+            <span class="lore__class"><svg class="ic"><use href="#i-lock"/></svg> CLASSIFICADO</span>
+          </div>
+          <h3 class="lore__title" id="loreTitle">A ORDEM DO CÓDICE ESCARLATE</h3>
+          <div class="lore__body" id="loreBody">
+            <p>Numa dimensão paralela onde o misticismo gótico colidiu com o avanço militar tático, existe uma sociedade secreta conhecida como a <b>Ordem do Códice Escarlate</b>. Vaxiel era uma das suas melhores «Executoras de Anomalias»: caçava abominações mágicas e apagava registos de feitiçaria proibida.</p>
+            <p>O pequeno livro antigo que ela carrega não é um diário comum — é o <b>Grimório Balístico</b>. Este tomo liga-se diretamente ao seu rifle de precisão de alta potência, permitindo-lhe calcular trajetórias impossíveis e imbuir as balas com feitiços de aniquilação e selamento.</p>
+            <p>O estandarte da facção proclama: <b>The Obsidian Wing / Potestas Absoluta / Ordo Perfectus</b>.</p>
+          </div>
+          <div class="lore__nav">
+            <div class="lore__tabs" role="tablist" aria-label="Ficheiros de lore">
+              <button class="lore__tab is-active" type="button" role="tab" aria-selected="true" data-lore="0"><span>01</span> A ORIGEM</button>
+              <button class="lore__tab" type="button" role="tab" aria-selected="false" data-lore="1"><span>02</span> O SEGREDO DO DESIGN</button>
+              <button class="lore__tab" type="button" role="tab" aria-selected="false" data-lore="2"><span>03</span> A FUGA</button>
+              <button class="lore__tab" type="button" role="tab" aria-selected="false" data-lore="3"><span>04</span> A FACHADA</button>
+            </div>
+            <div class="lore__pager">
+              <span class="mono" id="loreIndex">01 / 04</span>
+              <button class="circle-btn circle-btn--dark" id="lorePrev" type="button" aria-label="Ficheiro anterior"><svg class="ic"><use href="#i-arrow-left"/></svg></button>
+              <button class="circle-btn circle-btn--dark" id="loreNext" type="button" aria-label="Ficheiro seguinte"><svg class="ic"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Relíquias da Ordem -->
+      <div class="relics" data-reveal>
+        <article class="relic relic--banner">
+          <div class="relic__media"><img src="assets/img/banner_obsidian.jpg" alt="Estandarte da facção The Obsidian Wing / Potestas Absoluta / Ordo Perfectus" width="1400" height="971" loading="lazy" /></div>
+          <div class="relic__meta mono"><span>RELÍQUIA 01</span><span>ESTANDARTE</span></div>
+          <h4>The Obsidian Wing</h4>
+          <p>Brasão de guerra da Ordem: duas águias negras sobre estandarte escarlate, com o lema <em>Potestas Absoluta / Ordo Perfectus</em>.</p>
+        </article>
+        <article class="relic relic--stamp">
+          <div class="relic__media relic__media--contain"><img src="vax_imgs/codice-stamp.jpg" alt="Selo circular do Códice Escarlate: grimório em chamas entre correntes" width="510" height="507" loading="lazy" /></div>
+          <div class="relic__meta mono"><span>RELÍQUIA 02</span><span>SELO</span></div>
+          <h4>Sigillum Codicis</h4>
+          <p>Selo de autenticação de cada relatório de execução. Só um documento com este cunho é reconhecido pela Ordem.</p>
+        </article>
+        <article class="relic relic--book">
+          <div class="relic__media relic__media--contain"><img src="vax_imgs/codice-escarlate.jpg" alt="Emblema do Códice Escarlate: grimório acorrentado com raios vermelhos" width="344" height="192" loading="lazy" /></div>
+          <div class="relic__meta mono"><span>RELÍQUIA 03</span><span>GRIMÓRIO</span></div>
+          <h4>Grimório Balístico</h4>
+          <p>O tomo que liga Vaxiel ao rifle de precisão. Calcula trajetórias impossíveis e imbui cada bala com feitiços de aniquilação.</p>
+        </article>
+      </div>
+
+      <!-- Segunda Forma / Faraday -->
+      <div class="faraday" id="faradaySection" data-reveal>
+        <div class="faraday__copy">
+          <p class="eyebrow mono">// SEGUNDA FORMA — PODER DESCONTROLADO</p>
+          <h3 class="faraday__title">A GAIOLA DE<br>FARADAY MÁGICA</h3>
+          <p class="faraday__text" id="faradayText">O arnês de correias vermelhas e fivelas prateadas limita a energia dos feitiços de Vaxiel. Sem estas contenções, o seu próprio poder rasgaria o corpo — e a sua segunda forma manifesta-se com <b>asas de fogo de limites pretos</b> e libertação de energia em <b>raios destrutivos</b>, mais brilho, mais seriedade, mais arcano, mais desumano.</p>
+          <div class="faraday__controls">
+            <button class="btn btn--crimson" id="faradayToggle" type="button" aria-pressed="false"><span>ROMPER ARNÊS // SIMULAÇÃO</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+            <div class="faraday__meter-wrap">
+              <div class="faraday__status mono"><span>INTEGRIDADE DO ARNÊS</span><b id="faradayState">90% // CONTIDO</b></div>
+              <div class="faraday__meter" aria-hidden="true"><i id="faradayMeterFill"></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="faraday__visual">
+          <div class="faraday__rings" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="faraday__frame">
+            <span class="faraday__tag mono">ARQ. 11 // SEGUNDA FORMA</span>
+            <img id="faradayImg" src="vax_imgs/discroction-angel.jpg" alt="Segunda forma de Vaxiel: rutura do arnês da gaiola de Faraday, asas de fogo e raios destrutivos sobre ruínas" width="512" height="280" loading="lazy" />
+            <span class="faraday__scan" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <span class="sec-vert mono" aria-hidden="true">CÓDICE ESCARLATE — ARQUIVO CLASSIFICADO — NÍVEL EXECUTORA</span>
+    </section>
+
+    <!-- ============================================================
+         03 — TRANSMISSÃO / HUD TÁTICO-ARCANO
+         ============================================================ -->
+    <section class="sec sec--dark hudsec" id="hud" data-section="hud" data-theme="dark">
+      <div class="hudsec__word" aria-hidden="true">TRANSMISSÃO</div>
+
+      <header class="sec-head sec-head--dark" data-reveal>
+        <div class="sec-head__left">
+          <span class="sec-head__icon"><svg class="ic"><use href="#i-media"/></svg></span>
+          <div>
+            <p class="eyebrow mono">// 03 — PACOTE GRÁFICO // TRANSMISSÃO</p>
+            <h2 class="sec-title">TRANSMISSÃO</h2>
+          </div>
+        </div>
+        <div class="sec-head__right">
+          <p class="sec-head__desc">O HUD Tático-Arcano transforma cada stream num relatório de missão ao vivo: moldura de arnês, terminal de desencriptação e alertas tácticos.</p>
+          <p class="sec-head__meta mono"><span>OVERLAY 16:9</span><span>CANAL 01 // ENCRYPTED</span></p>
+        </div>
+      </header>
+
+      <!-- Player / mockup ao vivo -->
+      <div class="player" id="overlayMockup" data-reveal>
+        <div class="player__scene" aria-hidden="true"></div>
+        <div class="player__tint" aria-hidden="true"></div>
+        <div class="player__grid" aria-hidden="true"></div>
+
+        <div class="player__hud">
+          <div class="player__top">
+            <span class="player__rec mono"><i class="dot"></i> [REC] // VAXIEL-01</span>
+            <span class="player__signal mono">SINAL ENCRIPTADO // 60 FPS</span>
+            <span class="player__timer mono">INFILTRAÇÃO <b id="overlayClock">00:00:00</b></span>
+          </div>
+
+          <div class="player__reticle" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+          <span class="player__coords mono" aria-hidden="true">SETOR 04 // [ 34.21 : -8.77 ]</span>
+
+          <div class="player__chat">
+            <div class="player__chat-head mono"><span>[ TERMINAL // INTERCEÇÕES ]</span><span class="player__chat-dots"><i></i><i></i><i></i></span></div>
+            <div class="player__chat-lines mono" id="overlayChat" aria-live="polite"></div>
+          </div>
+
+          <div class="player__event mono">
+            <span class="player__event-tag">[ EVENTO RECENTE ]</span>
+            <b id="overlayEventTitle">NOVO SPOTTER NA LINHA DE VISÃO</b>
+            <span class="player__event-text" id="overlayEventText">SPOTTER_01 entrou no canal // Munição de inteligência confirmada</span>
+          </div>
+
+          <span class="player__buckle player__buckle--tl" aria-hidden="true"></span>
+          <span class="player__buckle player__buckle--tr" aria-hidden="true"></span>
+          <span class="player__buckle player__buckle--bl" aria-hidden="true"></span>
+          <span class="player__buckle player__buckle--br" aria-hidden="true"></span>
+        </div>
+
+        <div class="player__stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="feat-grid">
+        <article class="feat" data-reveal>
+          <div class="feat__head"><span class="feat__num mono">01</span><span class="feat__icon"><svg class="ic"><use href="#i-frame"/></svg></span></div>
+          <p class="eyebrow mono">// A MOLDURA — BORDER</p>
+          <h3>LINHAS METÁLICAS &amp; COURO</h3>
+          <p>Em vez de bordas fofas, o ecrã é emoldurado por finas linhas metálicas escuras, interligadas por tiras de couro preto e pequenas fivelas de prata, replicando o sistema de arnês do seu traje. Nos cantos, giram lentamente círculos de transmutação mágicos vermelhos.</p>
+          <div class="feat__data mono">
+            <div><span>TEMPO DE STREAM</span><b>DURAÇÃO DA INFILTRAÇÃO</b></div>
+            <div><span>FPS / PING</span><b>ESTABILIDADE DIMENSIONAL</b></div>
+          </div>
+        </article>
+        <article class="feat" data-reveal style="--d:.08s">
+          <div class="feat__head"><span class="feat__num mono">02</span><span class="feat__icon"><svg class="ic"><use href="#i-terminal"/></svg></span></div>
+          <p class="eyebrow mono">// TERMINAL DE DESENCRIPTAÇÃO</p>
+          <h3>CAIXA DE CHAT</h3>
+          <p>Vidro fumado translúcido escuro, finas bordas vermelhas e fonte monoespaçada. As mensagens dos Spotters não deslizam: aparecem «desencriptadas», de letras embaralhadas a texto legível, como interceções de rádio secreto.</p>
+          <div class="feat__terminal mono" aria-label="Pré-visualização do chat">
+            <div><span>&gt; SPOTTER_01:</span> Vaxiel, é só um gato a derrubar um copo!</div>
+            <div><span>&gt; VAXIEL:</span> Negativo. Teste de física local. Vetor de invasão confirmado.</div>
+            <div class="is-cursor"><span>&gt; A DESENCRIPTAR</span> █</div>
+          </div>
+        </article>
+        <article class="feat" data-reveal style="--d:.16s">
+          <div class="feat__head"><span class="feat__num mono">03</span><span class="feat__icon"><svg class="ic"><use href="#i-alert"/></svg></span></div>
+          <p class="eyebrow mono">// EVENTOS TÁTICOS — ALERTAS</p>
+          <h3>ALERTAS DE STREAM</h3>
+          <div class="alerts">
+            <div class="alert"><b class="mono">NOVO SUBSCRITOR</b><span>«Novo Spotter na Linha de Visão» — ferrolho de sniper, cápsula dourada em câmara lenta estilhaçando vidro, nome no fumo.</span></div>
+            <div class="alert"><b class="mono">DONATION / SUPERCHAT</b><span>«Entrega de Suprimentos Arcanos» — o grimório flutua e abre-se, feixe vermelho, voz estática: «Munição recebida. Carregando».</span></div>
+            <div class="alert"><b class="mono">RAID</b><span>«Reforços Dimensionais Detetados» — alerta geral vermelho, fenda no espaço-tempo, «Comandante Aliado» + tropas.</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         04 — CRONOGRAMA SEMANAL
+         ============================================================ -->
+    <section class="sec sec--paper calendar" id="cronograma" data-section="cronograma" data-theme="light">
+      <div class="cal-banner" data-reveal aria-label="Calendário de operações — Temporada 01">
+        <div class="cal-banner__bg" aria-hidden="true">
+          <div class="cal-banner__dots"></div>
+          <div class="cal-banner__rings"><i></i><i></i><i></i></div>
+          <div class="cal-banner__eagle eagle-mask"></div>
+          <div class="cal-banner__slash"></div>
+        </div>
+        <div class="cal-banner__content">
+          <div class="cal-banner__tag mono"><i class="sq"></i> TEMPORADA 01 // ROTINA SEMANAL</div>
+          <div class="cal-banner__title-wrap">
+            <span class="cal-banner__script">Calendário de Operações</span>
+            <h2 class="cal-banner__title">CRONOGRAMA<br>SEMANAL</h2>
+          </div>
+          <div class="cal-banner__chips mono">
+            <span class="pill pill--ink">3 TRANSMISSÕES / SEMANA</span>
+            <span class="pill pill--paper">SESSÕES DE 3–4 HORAS</span>
+            <span class="pill pill--paper">ANTI-ESGOTAMENTO</span>
+          </div>
+        </div>
+        <div class="cal-banner__side mono" aria-hidden="true">
+          <span>VX-01 // TERRA</span>
+          <span>DEZ 2026 — V.01</span>
+        </div>
+        <div class="cal-banner__stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="cal-intro" data-reveal>
+        <p>O maior erro de um VTuber a começar é transmitir todos os dias. O ideal são <b>3 dias de transmissão por semana, com sessões de 3 a 4 horas</b>, usando os dias offline para criar conteúdo curto que recruta novos Spotters.</p>
+        <ul class="cal-legend mono">
+          <li><i class="lg lg--live"></i> INFILTRAÇÃO // LIVE</li>
+          <li><i class="lg lg--off"></i> BACKOFFICE // OFFLINE</li>
+          <li><i class="lg lg--rest"></i> RACIONAMENTO // DESCANSO</li>
+        </ul>
+      </div>
+
+      <div class="cal-live" id="calLive" data-reveal aria-label="Próxima transmissão e estado do cronograma">
+        <div class="cal-live__main">
+          <p class="cal-live__tag mono"><i class="sq"></i><span id="calLiveTag">PRÓXIMA INFILTRAÇÃO</span></p>
+          <p class="cal-live__next"><b id="calLiveDay">—</b><span id="calLiveDate">A CALCULAR</span></p>
+          <p class="cal-live__meta mono" id="calLiveMeta">A SINCRONIZAR COM O RELÓGIO DA TERRA...</p>
+        </div>
+        <div class="cal-live__side">
+          <div class="cal-live__today mono"><span>HOJE</span><b id="calToday">—</b></div>
+          <div class="cal-live__timer">
+            <span class="cal-live__label mono" id="calLiveLabel">INÍCIO EM</span>
+            <div class="cal-live__count mono" role="timer" aria-live="off">
+              <span><b id="calDays">00</b><i>D</i></span>
+              <span><b id="calHours">00</b><i>H</i></span>
+              <span><b id="calMins">00</b><i>M</i></span>
+              <span><b id="calSecs">00</b><i>S</i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cal-board" id="scheduleList" data-reveal></div>
+
+      <div class="opsec">
+        <article class="opsec__card" data-reveal>
+          <div class="opsec__top mono"><span>[ OPSEC 01 ]</span><span class="opsec__icon"><svg class="ic"><use href="#i-media"/></svg></span></div>
+          <h3>CONTEÚDO CURTO É A TUA MUNIÇÃO</h3>
+          <p>Publica reações paranoicas a coisas perfeitamente normais em vídeos curtos (TikTok, Shorts, X, Instagram). É isso que vai «recrutar» os Spotters para o canal principal.</p>
+        </article>
+        <article class="opsec__card" data-reveal style="--d:.08s">
+          <div class="opsec__top mono"><span>[ OPSEC 02 ]</span><span class="opsec__icon"><svg class="ic"><use href="#i-chat"/></svg></span></div>
+          <h3>A BASE DE OPERAÇÕES</h3>
+          <p>Servidor de Discord «Quartel-General» ou «Arquivo do Códice»: a comunidade envia vídeos de gatinhos e receitas bizarras para análise com total seriedade militar ao sábado.</p>
+        </article>
+        <article class="opsec__card" data-reveal style="--d:.16s">
+          <div class="opsec__top mono"><span>[ OPSEC 03 ]</span><span class="opsec__icon"><svg class="ic"><use href="#i-lock"/></svg></span></div>
+          <h3>REGRA ANTI-ESGOTAMENTO</h3>
+          <p>Três transmissões impecáveis, mantendo a postura fria e calculista, valem mais do que seis streams em que a imersão quebra por cansaço.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         05 — OPERAÇÕES / COMPORTAMENTOS EM JOGOS
+         ============================================================ -->
+    <section class="sec sec--paper-2 ops" id="comportamentos" data-section="comportamentos" data-theme="light">
+      <header class="sec-head" data-reveal>
+        <div class="sec-head__left">
+          <span class="sec-head__icon"><svg class="ic"><use href="#i-ops"/></svg></span>
+          <div>
+            <p class="eyebrow mono">// 05 — CLASSIFICAÇÃO DE MISSÕES 01-04</p>
+            <h2 class="sec-title">OPERAÇÕES</h2>
+          </div>
+        </div>
+        <div class="sec-head__right">
+          <p class="sec-head__desc">Comportamentos em jogos. Cada género é um protocolo de campo: Vaxiel trata o caos dos videojogos como matéria-prima de inteligência militar.</p>
+          <p class="sec-head__meta mono"><span>4 PROTOCOLOS</span><span>STREAM // CAMPO DE TESTES</span></p>
+        </div>
+      </header>
+
+      <div class="ops__tabs" id="opsTabs" role="tablist" aria-label="Tipos de operação" data-reveal></div>
+
+      <div class="ops__stage" data-reveal>
+        <div class="ops__info">
+          <p class="eyebrow mono" id="opsKicker">[ STREAM 1 // JOGOS CASUAIS ]</p>
+          <h3 class="ops__title" id="opsTitle">TREINO DE SUBSISTÊNCIA</h3>
+          <p class="ops__lead" id="opsLead"></p>
+          <ul class="ops__points" id="opsPoints"></ul>
+          <div class="ops__chat">
+            <p class="eyebrow mono">// INTERAÇÃO TÍPICA — SPOTTERS</p>
+            <div id="opsChat" class="mono"></div>
+          </div>
+          <p class="ops__signoff" id="opsSignoff"></p>
+          <div class="ops__controls">
+            <button class="circle-btn circle-btn--ink" id="opsPrev" type="button" aria-label="Operação anterior"><svg class="ic"><use href="#i-arrow-left"/></svg></button>
+            <span class="mono ops__count"><b id="opsCurrent">01</b> / 04</span>
+            <button class="circle-btn circle-btn--ink" id="opsNext" type="button" aria-label="Operação seguinte"><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+        <div class="ops__art">
+          <div class="ops__ambient" id="opsAmbient" aria-hidden="true"></div>
+          <div class="ops__eagle eagle-mask" aria-hidden="true"></div>
+          <span class="ops__art-tag mono">PROTOCOLO // CAMPO</span>
+          <img id="opsImg" src="vax_imgs/ilustracao_vax01.jpg" alt="Vaxiel em operação" loading="lazy" />
+          <span class="ops__art-index" id="opsBigIndex" aria-hidden="true">01</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         06 — INTEL / RELATÓRIOS
+         ============================================================ -->
+    <section class="sec sec--paper intel" id="intel" data-section="intel" data-theme="light">
+      <header class="sec-head" data-reveal>
+        <div class="sec-head__left">
+          <span class="sec-head__icon"><svg class="ic"><use href="#i-intel"/></svg></span>
+          <div>
+            <p class="eyebrow mono">// 06 — CANAIS DE TRANSMISSÃO</p>
+            <h2 class="sec-title">INTEL</h2>
+          </div>
+        </div>
+        <div class="sec-head__right">
+          <p class="sec-head__desc">Relatórios, pacotes gráficos e análises de inteligência emitidos pelo Quartel-General para os Spotters.</p>
+          <p class="sec-head__meta mono"><span>ÚLTIMA ATUALIZAÇÃO // 2026-12-29</span><span>ARQUIVO ABERTO</span></p>
+        </div>
+      </header>
+
+      <div class="news">
+        <a class="news__feature" href="#cronograma" data-reveal>
+          <div class="news__cover">
+            <img src="assets/img/banner_obsidian.jpg" alt="Estandarte escarlate com as duas águias negras da Ordem" width="1400" height="971" loading="lazy" />
+            <span class="chip chip--paper mono">DESTAQUE</span>
+          </div>
+          <div class="news__meta mono"><span>// RELATÓRIO DE MISSÃO</span><span>2026-12-29</span></div>
+          <h3>Cronograma Semanal de Operações</h3>
+          <p>Três infiltrações por semana, três a quatro horas cada. Segunda e sexta em backoffice; domingo, racionamento de mana absoluto.</p>
+          <span class="link-more mono">ABRIR DOSSIÊ <svg class="ic"><use href="#i-arrow"/></svg></span>
+        </a>
+
+        <div class="news__side">
+          <a class="news__item" href="#hud" data-reveal style="--d:.08s">
+            <div class="news__thumb news__thumb--hud">
+              <img src="vax_imgs/discroction-angel.jpg" alt="Segunda forma de Vaxiel com asas de fogo e raios" width="512" height="280" loading="lazy" />
+              <span class="news__live mono"><i class="dot"></i>OVERLAY</span>
+            </div>
+            <div class="news__item-body">
+              <div class="news__meta mono"><span>// INTERCEÇÃO DE SINAL</span><span>2026-12-29</span></div>
+              <h3>Pacote Gráfico «HUD Tático-Arcano»</h3>
+              <p>Moldura metálica com arnês de couro, círculos de transmutação e terminal de desencriptação para os Spotters.</p>
+              <span class="link-more mono">VER OVERLAY <svg class="ic"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+          <a class="news__item" href="#comportamentos" data-reveal style="--d:.16s">
+            <div class="news__thumb">
+              <img src="vax_imgs/ilustracao_vax08.jpg" alt="Retrato de Vaxiel com olhar frio" width="342" height="244" loading="lazy" />
+              <span class="news__live mono">ANÁLISE</span>
+            </div>
+            <div class="news__item-body">
+              <div class="news__meta mono"><span>// ANÁLISE DE INTELIGÊNCIA</span><span>2026-12-29</span></div>
+              <h3>O Algoritmo é uma divindade hostil</h3>
+              <p>Memes são cognitohazards, gatos testam a física local e a complacência civil é o primeiro passo para a subjugação.</p>
+              <span class="link-more mono">LER RELATÓRIO <svg class="ic"><use href="#i-arrow"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="briefing" id="manual">
+        <div class="faq" data-reveal>
+          <p class="eyebrow mono">// MANUAL DO RECRUTA</p>
+          <h3 class="faq__title">PERGUNTAS<br>FREQUENTES</h3>
+          <div class="faq__list">
+            <details class="faq__item" name="faq" open>
+              <summary>
+                <span class="faq__num mono">01</span>
+                <b>Quem é a Vaxiel?</b>
+                <i class="faq__x" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__a"><p>É a última Executora de Anomalias da <b>Ordem do Códice Escarlate</b>, uma sociedade secreta que caçava abominações mágicas e apagava registos de feitiçaria proibida. Hoje transmite da Terra como <b>A Bibliotecária Tática</b>, Sniper Arcana da Ordem.</p></div>
+            </details>
+            <details class="faq__item" name="faq">
+              <summary>
+                <span class="faq__num mono">02</span>
+                <b>O que é o Grimório Balístico?</b>
+                <i class="faq__x" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__a"><p>Não é um diário: é um <b>tomo arcano ligado ao rifle de precisão</b>. Calcula trajetórias impossíveis e imbui cada bala com feitiços de aniquilação e selamento — tudo é meticulosamente escrito antes do disparo.</p></div>
+            </details>
+            <details class="faq__item" name="faq">
+              <summary>
+                <span class="faq__num mono">03</span>
+                <b>Porque é que ela fala como um relatório militar?</b>
+                <i class="faq__x" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__a"><p>Para Vaxiel, a Terra é território hostil e cada transmissão é uma operação de recolha de inteligência. O chat é um <b>terminal de interceções</b>, os memes são <b>cognitohazards</b> e os vídeos de gatinhos são testes de física local.</p></div>
+            </details>
+            <details class="faq__item" name="faq">
+              <summary>
+                <span class="faq__num mono">04</span>
+                <b>O que é a gaiola de Faraday mágica?</b>
+                <i class="faq__x" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__a"><p>É o <b>arnês de correias vermelhas e fivelas prateadas</b> que contém a energia dos feitiços dela. Quando um arnês cede, a segunda forma manifesta-se: asas de fogo de limites pretos, raios de energia e poder sem contenção.</p></div>
+            </details>
+            <details class="faq__item" name="faq">
+              <summary>
+                <span class="faq__num mono">05</span>
+                <b>O que é o Quartel-General?</b>
+                <i class="faq__x" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__a"><p>É o servidor da comunidade onde os <b>Spotters</b> se reúnem e enviam vídeos de gatinhos, memes e receitas bizarras para serem analisados com total seriedade militar — sobretudo ao sábado, no Protocolo de Análise Comunitária.</p></div>
+            </details>
+            <details class="faq__item" name="faq">
+              <summary>
+                <span class="faq__num mono">06</span>
+                <b>Quando e onde decorrem as transmissões?</b>
+                <i class="faq__x" aria-hidden="true"></i>
+              </summary>
+              <div class="faq__a"><p>Três infiltrações por semana — <b>terça, quinta e sábado</b> — com sessões de 3 a 4 horas. Segunda, quarta e sexta são dias de backoffice e domingo é racionamento de mana absoluto. O horário e o estado da próxima janela estão sempre atualizados no Cronograma.</p></div>
+            </details>
+          </div>
+        </div>
+
+        <aside class="recruit" data-reveal style="--d:.1s" aria-label="Protocolo de recrutamento de Spotters">
+          <p class="eyebrow mono">// PROTOCOLO DE RECRUTAMENTO</p>
+          <h3 class="recruit__title">ENTRA NA<br>LINHA DE VISÃO</h3>
+          <ol class="recruit__steps">
+            <li>
+              <span class="mono">01</span>
+              <div><b>SEGUE O CANAL</b><p>Ativa as notificações para não falhares nenhuma infiltração.</p></div>
+            </li>
+            <li>
+              <span class="mono">02</span>
+              <div><b>INSTALA-TE NO QUARTEL-GENERAL</b><p>Apresenta-te à comunidade, lê as regras e junta-te à linha de visão.</p></div>
+            </li>
+            <li>
+              <span class="mono">03</span>
+              <div><b>ENVIA INTELIGÊNCIA</b><p>Manda vídeos de gatinhos, memes e receitas bizarras para análise militar ao sábado.</p></div>
+            </li>
+          </ol>
+          <p class="recruit__note mono">// REGRA ÚNICA: RESPEITO. SEM SPAM, SEM TOXICIDADE — A BIBLIOTECÁRIA OBSERVA.</p>
+        </aside>
+      </div>
+
+      <div class="cta" data-reveal>
+        <div class="cta__eagle eagle-mask" aria-hidden="true"></div>
+        <div class="cta__content">
+          <p class="eyebrow mono">// RECOLHA DE INTELIGÊNCIA SOBRE A CULTURA DO NOVO MUNDO</p>
+          <h2 class="cta__title">JUNTA-TE<br>AOS SPOTTERS</h2>
+          <p class="cta__text">Envia vídeos suspeitos, memes e bizarrices para o Quartel-General. A Bibliotecária analisá-los-á com total seriedade militar.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--paper" href="#home"><span>ESTABELECER CONEXÃO</span><svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--outline-light" href="#home"><span>QUARTEL-GENERAL</span><svg class="ic"><use href="#i-chat"/></svg></a>
+          <div class="cta__socials">
+            <a href="#intel" aria-label="X / Twitter"><svg class="ic ic--fill"><use href="#i-x"/></svg></a>
+            <a href="#intel" aria-label="Twitch"><svg class="ic ic--fill"><use href="#i-twitch"/></svg></a>
+            <a href="#intel" aria-label="YouTube"><svg class="ic ic--fill"><use href="#i-youtube"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="footer">
+      <div class="footer__mega" aria-hidden="true">
+        <span class="footer__mega-slash">//</span><span>VAXIEL</span>
+      </div>
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-row">
+            <span class="eagle-mask footer__eagle" aria-hidden="true"></span>
+            <div>
+              <b>ORDEM DO CÓDICE ESCARLATE</b>
+              <span class="mono">OP. VAXIEL-01 // A BIBLIOTECÁRIA TÁTICA</span>
+            </div>
+          </div>
+          <p>«Pico de mana detetado no setor leste. Alvo neutralizado. Fechem os grimórios, Spotters. A Bibliotecária vai desconectar.»</p>
+        </div>
+        <nav class="footer__col" aria-label="Arquivo">
+          <h4 class="mono">ARQUIVO</h4>
+          <a href="#operadora">Operadora</a>
+          <a href="#lore">Lore</a>
+          <a href="#cronograma">Cronograma</a>
+          <a href="#comportamentos">Operações</a>
+        </nav>
+        <nav class="footer__col" aria-label="Canal">
+          <h4 class="mono">CANAL</h4>
+          <a href="#hud">Transmissão</a>
+          <a href="#intel">Intel</a>
+          <a href="#manual">Manual do Recruta</a>
+          <a href="#home">Estado do sinal</a>
+        </nav>
+        <div class="footer__col footer__col--status">
+          <h4 class="mono">ESTADO</h4>
+          <p class="mono"><span class="signal"><i class="dot"></i> SINAL ESTÁVEL</span></p>
+          <p class="mono">DIMENSÃO: TERRA</p>
+          <p class="mono">ARNÊS: <b id="footerHarness">90% // CONTIDO</b></p>
+        </div>
+      </div>
+      <div class="footer__base mono">
+        <span>ORDEM DO CÓDICE ESCARLATE // OP. VAXIEL-01</span>
+        <span>IDENTIFICAÇÃO DE DIMENSÃO: TERRA</span>
+        <span>© 2026 // SINAL ENCRIPTADO</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/main.js?v=20261229f"></script>
+</body>
+</html>

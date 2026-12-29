@@ -1,0 +1,60 @@
+PROMPT PARA ANALISAR NO GEMINI (Google AI Studio / gemini.google.com)
+====================================================================
+
+Carrega as 17 imagens da pasta vax_imgs/ (podes seleccionar todas de uma vez
+ou comprimi-las num .zip e carregar o zip). Se quiseres também analisar o site,
+carrega index.html, assets/styles.css, assets/main.js e/ou um screenshot do site
+aberto em http://localhost:8000.
+
+--- COPIAR A PARTIR DAQUI ---
+
+Analisa visualmente, uma a uma, todas as imagens que anexei. Não te bases apenas
+em OCR ou metadados: descreve o que realmente vês em cada ficheiro.
+
+Contexto: são ilustrações e peças de design extraídas de um board Figma para a
+VTuber "Vax — A Bibliotecária Tática (Sniper Arcana)", estética Gothic-Tech /
+Gothic-Witch, paleta #A82830 (escarlate), #292A2E (preto), #FFFFFF, #B37345.
+Fandom "Spotters"; Ordem do Códice Escarlate; Grimório Balístico; o arnês de
+correias vermelhas funciona como "gaiola de Faraday mágica"; segunda forma sem
+arneses, com asas de fogo de contornos pretos e raios de energia destrutivos.
+
+Para cada imagem devolve:
+1. Nome do ficheiro
+2. Descrição visual precisa (personagem/posa/expressão, roupa, acessórios,
+   cor dominante, fundo, cena, texto legível, frente/costas, se é UI/HUD/brasão)
+3. Sugestão de nome de ficheiro descritivo (se o actual não corresponder)
+
+Verifica em especial:
+- discroction-angel.jpg: mostra mesmo a Vax a quebrar um arnês da gaiola de
+  Faraday, com asas de fogo de limites pretos e raios destrutivos?
+- 01ilustracao_vax_principal.jpg, Banner.jpg, simbulo_vax.jpg,
+  codice-escarlate.jpg, codice-stamp.jpg e outfit_breakdown_gothic_tech.jpg:
+  os nomes são coerentes com o conteúdo?
+
+Por fim, se tiveres também o código/screenshot do site: compara a hierarquia,
+tipografia, espaçamento e presença cinematográfica com
+https://endfield.gryphline.com e indica 5 melhorias concretas.
+
+--- ATÉ AQUI ---
+
+FICHEIROS DA PASTA vax_imgs/ (17):
+01ilustracao_vax_principal.jpg
+Banner.jpg
+codice-escarlate.jpg
+codice-stamp.jpg
+discroction-angel.jpg
+ilustracao_vax01.jpg
+ilustracao_vax02.jpg
+ilustracao_vax03.jpg
+ilustracao_vax04.jpg
+ilustracao_vax05.jpg
+ilustracao_vax06.jpg
+ilustracao_vax07.jpg
+ilustracao_vax08.jpg
+ilustracao_vax_costas.jpg
+ilustracao_vax_frente-costas-e-costas.jpg
+outfit_breakdown_gothic_tech.jpg
+simbulo_vax.jpg
+
+Quando o Gemini responder, cola aqui o texto (ou o resumo por imagem) e eu
+actualizo o MAPEAMENTO.txt e ajusto o site ao que realmente se vê.
