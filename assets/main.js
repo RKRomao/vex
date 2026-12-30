@@ -6,7 +6,7 @@
   'use strict';
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const DIR = 'vax_imgs/';
+  const DIR = 'assets/img/';
   const pad2 = n => String(n).padStart(2, '0');
   const $ = id => document.getElementById(id);
 
